@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Anime Search</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+
+  <body>
+    <form id="form-elm">
+      <div id="search-input-cont">
+        <div>
+          <input
+            type="search"
+            placeholder="Naruto..."
+            id="search-input"
+            name="media-search"
+          />
+        </div>
+
+        <div id="media-type-selec">
+          <label for="anime">Anime</label>
+          <input
+            type="radio"
+            name="media-type"
+            id="anime"
+            value="ANIME"
+            checked
+          />
+
+          <label for="manga">Manga</label>
+          <input type="radio" name="media-type" id="manga" value="MANGA" />
+        </div>
+
+        <div id="btn-cont">
+          <button type="submit">Search</button>
+        </div>
+      </div>
+    </form>
+
+    <div id="search-results-cont"></div>
+
+    <div id="page-controls-cont">
+      <button id="page-left" type="button" disabled>◀️</button>
+
+      <input
+        type="number"
+        name="page-num"
+        id="page-num"
+        value="1"
+        min="1"
+        readonly
+      />
+
+      <button id="page-right" type="button" disabled>▶️</button>
+    </div>
+  </body>
+</html>
